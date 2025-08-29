@@ -1,0 +1,5 @@
+com\bajajfinserv\qualifier\dto\SubmissionRequest.class
+com\bajajfinserv\qualifier\dto\WebhookRequest.class
+com\bajajfinserv\qualifier\logic\AppRunner.class
+com\bajajfinserv\qualifier\QualifierApplication.class
+com\bajajfinserv\qualifier\dto\WebhookResponse.class
